@@ -1,0 +1,22 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "whichFolder": "subdir",
+    "solutionName": "gridavera-secure-browsing",
+    "useGulp": false,
+    "componentType": "extension",
+    "extensionType": "ApplicationCustomizer",
+    "componentName": "GridaveraSecureBrowsing",
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.14.0",
+    "sdksVersions": {},
+    "version": "1.22.2",
+    "libraryName": "gridavera-secure-browsing",
+    "libraryId": "0f35677f-a016-41a9-b558-0cfd281251dd",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionShortDescription": "gridavera-secure-browsing description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false
+  }
+}

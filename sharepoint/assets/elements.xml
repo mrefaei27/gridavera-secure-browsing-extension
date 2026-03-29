@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Elements xmlns="http://schemas.microsoft.com/sharepoint/">
+    <CustomAction
+        Title="GridaveraSecureBrowsing"
+        Location="ClientSideExtension.ApplicationCustomizer"
+        ClientSideComponentId="73914507-18ca-4130-850e-85b1894adbb3"
+        ClientSideComponentProperties="{&quot;testMessage&quot;:&quot;Test message&quot;}">
+    </CustomAction>
+</Elements>
